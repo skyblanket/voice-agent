@@ -1,0 +1,11 @@
+# build artifacts
+/bin/
+*.dSYM/
+*.gen.c
+
+# local secrets / env (keep .env.example)
+.env
+.env.local
+
+# OS
+.DS_Store
